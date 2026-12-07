@@ -1,4 +1,6 @@
-# Detyra Kompetence · Fizika 6
+# Detyra Kompetence
+
+## Fizikë për klasën VI
 
 Ushtrime në shqip për klasën e gjashtë, të bazuara në hartën mësimore të librit [Fizika 6 Libër bazë](https://dukagjinibotime.com/libra/fizika-6-liber-baze) nga Dukagjini, deri në faqen 85.
 
@@ -8,9 +10,17 @@ Ushtrime në shqip për klasën e gjashtë, të bazuara në hartën mësimore t�
 - Historia e testeve, testi i fundit dhe datat e rikujtimit ruhen në shfletuesin e nxënësit. Temat për rikujtim ndikojnë në zgjedhjen e skenarit të ardhshëm kur ato gjenden në një skenar të papërdorur. Rikujtimet zhvillohen me intervale prej 1, 3, 7 dhe 14 ditësh.
 - Pyetjet dhe përgjigjet janë pjesë e aplikacionit statik. Aplikacioni është për ushtrime individuale.
 
+## Matematikë për klasën IV
+
+**Thyesat në panairin e shkollës** është një mësim ndërdisiplinor në shqip. Ai përfshin gjashtë orë, tri veprimtari ndërvepruese dhe një kontroll përmbyllës.
+
+- [Hap mësimin në shfletues](mesime/thyesat-klasa-iv/index.html). Për përdorim pa internet, shkarko skedarin HTML dhe hape në shfletues.
+- [Shkarko paketën për OpenMAIC](mesime/thyesat-klasa-iv/Thyesat_Klasa_IV.maic.zip). Në OpenMAIC 1.6.1 zgjidh **Import Classroom** dhe ngarko ZIP-in të pahapur.
+- [Lexo udhëzuesin për mësuesin ose prindin](mesime/thyesat-klasa-iv/Udhezuesi_i_Thyesave_Klasa_IV.md).
+
 ## Përdorimi lokal
 
-Ekzekuto `node serve.js` nga rrënja e projektit me Node.js 20 ose më të ri dhe hap `http://127.0.0.1:4173`.
+Ekzekuto `node serve.js` nga rrënja e projektit me Node.js 20 ose më të ri dhe hap `http://127.0.0.1:4173`. Mësimi i thyesave gjendet te `/mesime/thyesat-klasa-iv/`.
 
 ## Publikimi në Vercel
 

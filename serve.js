@@ -10,6 +10,10 @@ const files = new Map([
   ['/questions.js', ['questions.js', 'text/javascript; charset=utf-8']],
   ['/favicon.svg', ['favicon.svg', 'image/svg+xml']],
   ['/physics-lab.jpg', ['physics-lab.jpg', 'image/jpeg']],
+  ['/mesime/thyesat-klasa-iv/', ['mesime/thyesat-klasa-iv/index.html', 'text/html; charset=utf-8']],
+  ['/mesime/thyesat-klasa-iv/index.html', ['mesime/thyesat-klasa-iv/index.html', 'text/html; charset=utf-8']],
+  ['/mesime/thyesat-klasa-iv/Thyesat_Klasa_IV.maic.zip', ['mesime/thyesat-klasa-iv/Thyesat_Klasa_IV.maic.zip', 'application/zip']],
+  ['/mesime/thyesat-klasa-iv/Udhezuesi_i_Thyesave_Klasa_IV.md', ['mesime/thyesat-klasa-iv/Udhezuesi_i_Thyesave_Klasa_IV.md', 'text/markdown; charset=utf-8']],
 ]);
 
 const port = Number(process.env.PORT || 4173);
